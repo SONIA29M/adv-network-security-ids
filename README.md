@@ -17,6 +17,12 @@ The project is a virtual-lab intrusion detection and monitoring platform. It cap
 | Simon Richards | Backend/database |
 | Aryan Kumar | Detection engine |
 
+## Team components
+
+This repository contains my prototype of the dashboard and testing component in `src/`, with design files in `docs/` and screenshots in `screenshots/`. It runs on generated sample data.
+
+The lab setup, detection engine, database and the team's own completed dashboard and evaluation are in `IDS-Network-Threat-Monitoring/`. That folder was prepared by my teammates, and its results are theirs. It is not integrated with the dashboard in `src/`.
+
 
 ## Architecture
 
