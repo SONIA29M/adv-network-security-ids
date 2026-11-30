@@ -105,7 +105,7 @@ Only run `attack_runner.py` without `--dry-run` against lab machines the team ow
 
 - **Done:** dashboard on sample data, attack runner, metrics script, sample-data generators, test plan, alert schema.
 - **Sample results:** on the generated sample data, `metrics.py` reports 37 of 40 attacks detected (92.5%), 2 false alerts out of 39 (5.1%), and 4.8 s average latency. These numbers come from generated data and only show that the measurement pipeline works. They are not results from a real detection system.
-- **Not yet implemented:** the virtual lab, traffic capture (Zeek/Suricata), the detection engine, and the shared event database. Until those exist, the dashboard cannot show real alerts and the 40 official attacks cannot be run.
+- **Other components:** the lab, capture, detection engine and database are in `IDS-Network-Threat-Monitoring/`. They are not connected to the dashboard in `src/`.
 
 ## Known issues and open decisions
 
